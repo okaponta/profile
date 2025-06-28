@@ -1,33 +1,48 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>dairy on Okaponta</title>
+    <title>Dairy on Okaponta</title>
     <link>https://okaponta.github.io/profile/tags/dairy/</link>
-    <description>Recent content in dairy on Okaponta</description>
+    <description>Recent content in Dairy on Okaponta</description>
     <image>
+      <title>Okaponta</title>
       <url>https://okaponta.github.io/profile/profile.jpg</url>
       <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Tue, 21 Sep 2021 03:12:32 +0900</lastBuildDate><atom:link href="https://okaponta.github.io/profile/tags/dairy/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 21 Sep 2021 03:12:32 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/tags/dairy/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ブログを開設してみた</title>
       <link>https://okaponta.github.io/profile/posts/init/</link>
       <pubDate>Tue, 21 Sep 2021 03:12:32 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/init/</guid>
-      <description>動機 新卒で入社してから、もっぱらサーバー側の開発に携わってきました。 しかし、エンジニアで生活するにあたって、Webとかフロントとかできないことへのコンプレックスが一定あります😅
-その克服と、今後個人としてキャリアを伸ばす上でも成果などをまとめておけるとも思ったので今回作るに至りました💪
-技術選定など ホームページを作るのに、サーバーとかドメインとか用意するのはお金かかりそうだし、無料でできるGithub Pagesがいいのかなぁとかぼんやり考えてました。
-静的サイトについて色々調べてみると、Hugoを使うとわりかし簡単に作れるらしい。 正直作ったこともないのでよくわからず、とりあえずHugo + Github Pagesで作ることにしました。
-こんな適当でいいのかとか思いますが、まあ趣味の一環なので手を動かして楽しむこと重視でエイヤで決めちゃいました💦
-公開の流れ 今の構成だと以下の流れで公開してます。
- ローカルでコンテンツ作成 ローカルビルド githubにプッシュ  ローカルビルドも0.1秒とかで終わるのでたいしてストレスでもないですが、気が向いたら自動化しとこうと思います。 CircleCIとかNetlifyとかGithub Actionsとかですかね。
-感想など めっちゃ簡単に作れてビックリしてます。。 コンテンツとか作らずに適当に公開とかであれば本当にすぐできちゃいます。
-あとから調べたらホスト先はNetlify使うのが簡単みたいですね。 特に困ってないのでしならくはGithub Pagesを使うつもりですが、今後使う機会があれば使ってみたいな。
-あと、Hugoはマークダウンで記事書けちゃうんでWebとかフロントについては何も知見得れませんでした笑
-簡単すぎるのも罪ですね🤔</description>
+      <description>&lt;h2 id=&#34;動機&#34;&gt;動機&lt;/h2&gt;
+&lt;p&gt;新卒で入社してから、もっぱらサーバー側の開発に携わってきました。
+しかし、エンジニアで生活するにあたって、Webとかフロントとかできないことへのコンプレックスが一定あります😅&lt;/p&gt;
+&lt;p&gt;その克服と、今後個人としてキャリアを伸ばす上でも成果などをまとめておけるとも思ったので今回作るに至りました💪&lt;/p&gt;
+&lt;h2 id=&#34;技術選定など&#34;&gt;技術選定など&lt;/h2&gt;
+&lt;p&gt;ホームページを作るのに、サーバーとかドメインとか用意するのはお金かかりそうだし、無料でできるGithub Pagesがいいのかなぁとかぼんやり考えてました。&lt;/p&gt;
+&lt;p&gt;静的サイトについて色々調べてみると、Hugoを使うとわりかし簡単に作れるらしい。
+正直作ったこともないのでよくわからず、とりあえずHugo + Github Pagesで作ることにしました。&lt;/p&gt;
+&lt;p&gt;こんな適当でいいのかとか思いますが、まあ趣味の一環なので手を動かして楽しむこと重視でエイヤで決めちゃいました💦&lt;/p&gt;
+&lt;h2 id=&#34;公開の流れ&#34;&gt;公開の流れ&lt;/h2&gt;
+&lt;p&gt;今の構成だと以下の流れで公開してます。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ローカルでコンテンツ作成&lt;/li&gt;
+&lt;li&gt;ローカルビルド&lt;/li&gt;
+&lt;li&gt;githubにプッシュ&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;ローカルビルドも0.1秒とかで終わるのでたいしてストレスでもないですが、気が向いたら自動化しとこうと思います。
+CircleCIとかNetlifyとかGithub Actionsとかですかね。&lt;/p&gt;
+&lt;h2 id=&#34;感想など&#34;&gt;感想など&lt;/h2&gt;
+&lt;p&gt;めっちゃ簡単に作れてビックリしてます。。
+コンテンツとか作らずに適当に公開とかであれば本当にすぐできちゃいます。&lt;/p&gt;
+&lt;p&gt;あとから調べたらホスト先はNetlify使うのが簡単みたいですね。
+特に困ってないのでしならくはGithub Pagesを使うつもりですが、今後使う機会があれば使ってみたいな。&lt;/p&gt;
+&lt;p&gt;あと、Hugoはマークダウンで記事書けちゃうんでWebとかフロントについては何も知見得れませんでした笑&lt;br&gt;
+簡単すぎるのも罪ですね🤔&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

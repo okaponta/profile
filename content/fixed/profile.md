@@ -32,7 +32,9 @@ ShowPostNavLinks: false
    - スクラム開発チーム @ 仮想通貨の自社プロダクト
    - 開発リーダー @ Salesforceを用いた保険のフロント移行PJ
  - 2021-現在 株式会社リクルート
-   - 開発者 @ オーダーエントリーシステム開発
+   - 開発者 @ オーダーエントリーシステム
+   - 開発リーダー @ POSレジ向けモバイルオーダー開発
+   - 開発リーダー @ モバイルオーダー
 
 ## Skills
 
@@ -45,15 +47,14 @@ ShowPostNavLinks: false
      - Java
      - Kotlin
      - TypeScript
+     - Python
      - その他ちまちまと
-   - お勉強中
+   - 趣味でちょくちょく
      - Rust
      - Go
-     - Python
  - Other
    - AWSは結構使ってます
-   - 10人ほどのチームのマネジメント経験あり。ですが、今はあまりやりたくないです。
-   - AtCoder 水(Rust)
+   - AtCoder 青(Rust)
    - TOEIC 950
 
 ## Education

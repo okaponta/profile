@@ -1,221 +1,550 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>30days challenge on Okaponta</title>
+    <title>30days Challenge on Okaponta</title>
     <link>https://okaponta.github.io/profile/tags/30days-challenge/</link>
-    <description>Recent content in 30days challenge on Okaponta</description>
+    <description>Recent content in 30days Challenge on Okaponta</description>
     <image>
+      <title>Okaponta</title>
       <url>https://okaponta.github.io/profile/profile.jpg</url>
       <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Sun, 11 Dec 2022 12:00:00 +0900</lastBuildDate><atom:link href="https://okaponta.github.io/profile/tags/30days-challenge/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 11 Dec 2022 12:00:00 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/tags/30days-challenge/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2022年11月〜毎日9時代に起きるチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-11-challenge/</link>
       <pubDate>Sun, 11 Dec 2022 12:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-11-challenge/</guid>
-      <description>この企画の説明  夜ふかしがちだったので、改めて挑戦  結果 😭失敗😭
-全然無理でした、やっぱり子供がいると自分の時間が夜しかとれないのとでなかなか夜はやく寝られません・・・
-その他振り返り 仕事は相変わらず忙しく、チームリーダー的なポジションになったのですが、正直技術力は最近上がっているかと言われると微妙。。
-マネジメントやらそういう能力が鍛えられている気はするのですが、それよりかは技術力をもうちょい伸ばしていきたい。
-裁量はあるので、やらなきゃいけない仕事をぱっぱと終わらせて個人やチームの成長に時間を割けるようになりたい。
-来月 腹筋ローラーチャレンジ</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;夜ふかしがちだったので、改めて挑戦&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;😭&lt;strong&gt;失敗&lt;/strong&gt;😭&lt;/p&gt;
+&lt;p&gt;全然無理でした、やっぱり子供がいると自分の時間が夜しかとれないのとでなかなか夜はやく寝られません・・・&lt;/p&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;仕事は相変わらず忙しく、チームリーダー的なポジションになったのですが、正直技術力は最近上がっているかと言われると微妙。。&lt;br&gt;
+マネジメントやらそういう能力が鍛えられている気はするのですが、それよりかは技術力をもうちょい伸ばしていきたい。&lt;br&gt;
+裁量はあるので、やらなきゃいけない仕事をぱっぱと終わらせて個人やチームの成長に時間を割けるようになりたい。&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;腹筋ローラーチャレンジ&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年10月〜毎週ランニングチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-10-challenge/</link>
       <pubDate>Sun, 06 Nov 2022 23:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-10-challenge/</guid>
-      <description>この企画の説明  健康のために毎週ランニングをすることにしました  結果 🎉達成🎉
-週1ですが、結構効果あったように思えます・・・！
-(特に午前中に)太陽の光を浴びながら体を動かした日は有意義な一日を過ごせたような気がします。
-その他振り返り 仕事が忙しくて個人開発が疎かになっています、、
-なんだかんだ家族の用事も増えて思うように時間が捻出できない・・・
-また、仕事の方もリリースも終わりひと段落しそうではあります。
-ゼロからプロダクトのソースコードを書く経験がなかったので、実際に動いて使われるとなると感無量です。事業会社ならではの感情ですね。
-Kotlinもさわれたのも、SpringBootをきちんと理解できたのは今後のキャリアにもプラスに働きそうです。
-忙しかったけど、手触り感をもってプロダクトを作れたのは楽しかったし今後も運用まで見れるのは結構嬉しい。
-リリースまで忙しかった分、おやすみを4日ほどとれそうです。
-これまで疎かになっていた個人開発など頑張っていきたい！
-来月 毎日9時代に起きる</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;健康のために毎週ランニングをすることにしました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;週1ですが、結構効果あったように思えます・・・！&lt;br&gt;
+(特に午前中に)太陽の光を浴びながら体を動かした日は有意義な一日を過ごせたような気がします。&lt;/p&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;仕事が忙しくて個人開発が疎かになっています、、&lt;br&gt;
+なんだかんだ家族の用事も増えて思うように時間が捻出できない・・・&lt;/p&gt;
+&lt;p&gt;また、仕事の方もリリースも終わりひと段落しそうではあります。&lt;br&gt;
+ゼロからプロダクトのソースコードを書く経験がなかったので、実際に動いて使われるとなると感無量です。事業会社ならではの感情ですね。&lt;/p&gt;
+&lt;p&gt;Kotlinもさわれたのも、SpringBootをきちんと理解できたのは今後のキャリアにもプラスに働きそうです。&lt;br&gt;
+忙しかったけど、手触り感をもってプロダクトを作れたのは楽しかったし今後も運用まで見れるのは結構嬉しい。&lt;/p&gt;
+&lt;p&gt;リリースまで忙しかった分、おやすみを4日ほどとれそうです。&lt;br&gt;
+これまで疎かになっていた個人開発など頑張っていきたい！&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;毎日9時代に起きる&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年9月〜蟻本を4-2まで読み切るチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-09-challenge/</link>
       <pubDate>Sun, 02 Oct 2022 23:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-09-challenge/</guid>
-      <description>この企画の説明  ずっと読んでるのに終わらない蟻本を力をいれて読もうと今月の課題にしてみました  結果 🎉達成🎉
-1日3ページくらいだったのですが、ギリギリなんとか読み終わりました。。
-あと一回ほど一ヶ月頑張って読めば読みきれそうです。。
-ページ数はたいしたことないんですが、なんというか分量がすごくて読むのにめっちゃ時間かかりますねぇ〜
-今月の時間の使い方 ちょっと育児で自分の時間がコントロールしにくくなったので、記録つけるのやめました・・・ また必要になったら再開するかもです。
-その他振り返り 仕事と育児でなかなか個人開発する時間がとれず・・・
-来月 週1でランニングデーを作る</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ずっと読んでるのに終わらない蟻本を力をいれて読もうと今月の課題にしてみました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;1日3ページくらいだったのですが、ギリギリなんとか読み終わりました。。&lt;br&gt;
+あと一回ほど一ヶ月頑張って読めば読みきれそうです。。&lt;br&gt;
+ページ数はたいしたことないんですが、なんというか分量がすごくて読むのにめっちゃ時間かかりますねぇ〜&lt;/p&gt;
+&lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
+&lt;p&gt;ちょっと育児で自分の時間がコントロールしにくくなったので、記録つけるのやめました・・・
+また必要になったら再開するかもです。&lt;/p&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;仕事と育児でなかなか個人開発する時間がとれず・・・&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;週1でランニングデーを作る&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年8月〜子供のおむつをできるだけ交換チャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-08-challenge/</link>
       <pubDate>Sun, 04 Sep 2022 15:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-08-challenge/</guid>
-      <description>この企画の説明  育休中は普通にやっていたおむつ替えを、仕事はじめてからも意識的にやるように掲げました。  結果 🎉達成🎉
-いざ手をつけちゃえば1分-2分で終わるのですが、なかなか仕事終わって疲れてるとそのやる気が出ない・・・ まあおむつ替えたらそのぶんのんびりしたりお菓子食べたりしてます笑
-今月の時間の使い方 なかなか寝る時間が遅くなっちゃっています。。 仕事終わって、こどもをお風呂にいれて、、その後に勉強して、趣味の時間・・・って思うとなかなか寝られません。。
-平日 休日 先月よりは改善しましたが、なんか時間の割に寝てる気がしません・・・ うーん、、、
- 就寝の平均時間  平日 2:08 休日 2:24   起床の平均時間  平日 10:24 休日 11:04   睡眠の平均時間  平日 8:00 休日 8:47    その他振り返り 子供のお世話をしつつ、仕事も結構新しいことづくしなのでちょっと疲れてきたかも・・・？
-休日も趣味をして、勉強して、育児して、と寝る以外あんまり休息できていない気がする、、なんか対策あるのかなぁ。。
-来月 蟻本の4-2までを読み切る</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;育休中は普通にやっていたおむつ替えを、仕事はじめてからも意識的にやるように掲げました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;いざ手をつけちゃえば1分-2分で終わるのですが、なかなか仕事終わって疲れてるとそのやる気が出ない・・・
+まあおむつ替えたらそのぶんのんびりしたりお菓子食べたりしてます笑&lt;/p&gt;
+&lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
+&lt;p&gt;なかなか寝る時間が遅くなっちゃっています。。
+仕事終わって、こどもをお風呂にいれて、、その後に勉強して、趣味の時間・・・って思うとなかなか寝られません。。&lt;/p&gt;
+&lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-08-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-08-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;先月よりは改善しましたが、なんか時間の割に寝てる気がしません・・・
+うーん、、、&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;就寝の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 2:08&lt;/li&gt;
+&lt;li&gt;休日 2:24&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;起床の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 10:24&lt;/li&gt;
+&lt;li&gt;休日 11:04&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;睡眠の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 8:00&lt;/li&gt;
+&lt;li&gt;休日 8:47&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;子供のお世話をしつつ、仕事も結構新しいことづくしなのでちょっと疲れてきたかも・・・？&lt;br&gt;
+休日も趣味をして、勉強して、育児して、と寝る以外あんまり休息できていない気がする、、なんか対策あるのかなぁ。。&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;蟻本の4-2までを読み切る&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年7月〜iPhoneのスクリームタイム1時間チャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-07-challenge/</link>
       <pubDate>Wed, 10 Aug 2022 15:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-07-challenge/</guid>
-      <description>この企画の説明  スマホを見ている時間が長いなと思ったので1時間に抑えようと試みました。  結果 😭失敗😭
-youtubeは結構気軽に禁止できたのですが、スマホ1時間は結構きつかった・・・
-外出先で待ち時間ができた時などついつい触ってしまい1時間をこしちゃいました。
-それでも、もともと2-3時間見ていたのが1時間半程度には抑えられました。
-なんだかんだこのチャレンジ後も習慣続く傾向にあるみたいなので、スマホも意識的に遠ざけようと思います。
-今月の時間の使い方 なんだかんだ時間の使い方の記録を続けています。
-分類が増えすぎて見にくいので、近々リファクタ予定。
-平日 休日 こどものお風呂後に趣味の時間をずらして生活リズムがまた悪くなりはじめました・・・
-夏休み中に改善予定・・・
- 就寝の平均時間  平日 2:30 休日 2:48   起床の平均時間  平日 10:15 休日 11:04   睡眠の平均時間  平日 7:22 休日 8:32    その他振り返り 転職したときに「こういうことやりたい」と言っていたドンピシャの仕事ができてめちゃくちゃ楽しいです。
-仕事で興味ある技術など使えて、立ち上げ経験できる機会もそんなにないので楽しんでいきたい
-来月 こどものおむつをできるだけ交換するチャレンジをします。
-仕事ある日もあるので達成条件は最低でも1日1回で。</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;スマホを見ている時間が長いなと思ったので1時間に抑えようと試みました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;😭&lt;strong&gt;失敗&lt;/strong&gt;😭&lt;/p&gt;
+&lt;p&gt;youtubeは結構気軽に禁止できたのですが、スマホ1時間は結構きつかった・・・&lt;br&gt;
+外出先で待ち時間ができた時などついつい触ってしまい1時間をこしちゃいました。&lt;/p&gt;
+&lt;p&gt;それでも、もともと2-3時間見ていたのが1時間半程度には抑えられました。&lt;br&gt;
+なんだかんだこのチャレンジ後も習慣続く傾向にあるみたいなので、スマホも意識的に遠ざけようと思います。&lt;/p&gt;
+&lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
+&lt;p&gt;なんだかんだ時間の使い方の記録を続けています。&lt;br&gt;
+分類が増えすぎて見にくいので、近々リファクタ予定。&lt;/p&gt;
+&lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-07-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-07-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;こどものお風呂後に趣味の時間をずらして生活リズムがまた悪くなりはじめました・・・&lt;br&gt;
+夏休み中に改善予定・・・&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;就寝の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 2:30&lt;/li&gt;
+&lt;li&gt;休日 2:48&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;起床の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 10:15&lt;/li&gt;
+&lt;li&gt;休日 11:04&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;睡眠の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 7:22&lt;/li&gt;
+&lt;li&gt;休日 8:32&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;転職したときに「こういうことやりたい」と言っていたドンピシャの仕事ができてめちゃくちゃ楽しいです。&lt;br&gt;
+仕事で興味ある技術など使えて、立ち上げ経験できる機会もそんなにないので楽しんでいきたい&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;こどものおむつをできるだけ交換するチャレンジをします。&lt;br&gt;
+仕事ある日もあるので達成条件は最低でも1日1回で。&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年6月〜YouTubeみないチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-06-challenge/</link>
       <pubDate>Mon, 04 Jul 2022 18:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-06-challenge/</guid>
-      <description>この企画の説明  YouTubeの閲覧で無駄な時間を過ごしていたので、1ヶ月Youtube見ないようにしました。  結果 🎉達成🎉
-一度見始めると関連動画などでどんどん気になって見ちゃうのですが、初めから見ないようにしておけば特に苦もなく見ないでいられました。
-プライベートのWindowsパソコンのhosts設定でyoutubeはlocalhostにルーティングするように設定したのが強制力あってよかったです笑
-これからも不必要な動画は見ないように習慣づけていきたいです。
-その他振り返り 6月は育休をいただいて、育児に専念したり家族との時間を多くとりました。
-やってみてはじめて両親には感謝だなぁとしみじみ思います、まだまだこれからですが引き続き頑張っていきます！
-また、来月から仕事もチーム立ち上げということでガラッと変わりそうで楽しみです。プライベートでも仕事でもインプットとアウトプット増やして一層学んでいきます！！
-来月 iPhoneのスクリーンタイム1時間チャレンジを行います！</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;YouTubeの閲覧で無駄な時間を過ごしていたので、1ヶ月Youtube見ないようにしました。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;一度見始めると関連動画などでどんどん気になって見ちゃうのですが、初めから見ないようにしておけば特に苦もなく見ないでいられました。&lt;br&gt;
+プライベートのWindowsパソコンのhosts設定でyoutubeはlocalhostにルーティングするように設定したのが強制力あってよかったです笑&lt;/p&gt;
+&lt;p&gt;これからも不必要な動画は見ないように習慣づけていきたいです。&lt;/p&gt;
+&lt;h2 id=&#34;その他振り返り&#34;&gt;その他振り返り&lt;/h2&gt;
+&lt;p&gt;6月は育休をいただいて、育児に専念したり家族との時間を多くとりました。&lt;br&gt;
+やってみてはじめて両親には感謝だなぁとしみじみ思います、まだまだこれからですが引き続き頑張っていきます！&lt;/p&gt;
+&lt;p&gt;また、来月から仕事もチーム立ち上げということでガラッと変わりそうで楽しみです。プライベートでも仕事でもインプットとアウトプット増やして一層学んでいきます！！&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;iPhoneのスクリーンタイム1時間チャレンジを行います！&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年5月〜平均2時前に寝るチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-05-challenge/</link>
       <pubDate>Wed, 01 Jun 2022 10:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-05-challenge/</guid>
-      <description>この企画の説明  生活リズム改善のために毎日2時前に寝るチャレンジを行いました(リベンジ)  結果 😭失敗😭
-不可能でした、生活リズム改善系はマジで難しいです。。
-平日にちょっと仕事遅く終わるとそこから趣味の時間をとって、、なんやかんやしてると結構遅くなってしまうことが多くなってしまいました。
-また、結局早く寝たところで起床時間に変化なかったですのであんまり意味なかったような気がします。
-意識的にちょっとずつ早起きを頑張ろうと思った5月でした。
-ここに書くのか微妙ですが、5月に第一子が誕生しました・・・！ これから忙しくなりそうですが子供の力も借りて早起きマンになりたいです笑
-来月 Youtube禁止チャレンジを行います！</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;生活リズム改善のために毎日2時前に寝るチャレンジを行いました(リベンジ)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;😭&lt;strong&gt;失敗&lt;/strong&gt;😭&lt;/p&gt;
+&lt;p&gt;不可能でした、生活リズム改善系はマジで難しいです。。&lt;br&gt;
+平日にちょっと仕事遅く終わるとそこから趣味の時間をとって、、なんやかんやしてると結構遅くなってしまうことが多くなってしまいました。&lt;/p&gt;
+&lt;p&gt;また、結局早く寝たところで起床時間に変化なかったですのであんまり意味なかったような気がします。&lt;br&gt;
+意識的にちょっとずつ早起きを頑張ろうと思った5月でした。&lt;/p&gt;
+&lt;p&gt;ここに書くのか微妙ですが、5月に第一子が誕生しました・・・！
+これから忙しくなりそうですが子供の力も借りて早起きマンになりたいです笑&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;Youtube禁止チャレンジを行います！&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年4月〜毎日2時前に寝るチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-04-challenge/</link>
       <pubDate>Sun, 01 May 2022 19:45:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-04-challenge/</guid>
-      <description>この企画の説明  生活リズム改善のために毎日2時前に寝るチャレンジを行いました  結果 😭失敗😭
-先月の終わりから体調を崩しがちだったのですが、コロナウイルスにかかっていました・・・
-正直今月はチャレンジどころではなく行動記録も途中から断念してしまったため、来月に延期します。
-コロナについて ざっくりですが、以下のような流れでした。
-自分は咳がとてもとてもしんどかったです。。
- 3月の終わりに喉の痛みと咳と微熱で会社を何日か休む  このときはPCR陰性   喉の痛みは回復したが、咳はずっと残っていた 咳止めなどもらうが治らず。 4/10くらいに急に高熱(39度くらい)が出て会社を休む  抗原検査で陽性   保健所から連絡を待ち、翌々日からホテル療養 発症から5日後くらいに少し咳など落ち着いてきて起き上がれるレベルに 予定日通りホテルから出所したが、咳が再発  喘息などで使う薬で咳がおさまった   5月入ったが、薬がないとまだ咳が出る状況  来月 前回のから引き続きで、平均して 2 時前にベッドに入るチャレンジをします！</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;生活リズム改善のために毎日2時前に寝るチャレンジを行いました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;😭&lt;strong&gt;失敗&lt;/strong&gt;😭&lt;/p&gt;
+&lt;p&gt;先月の終わりから体調を崩しがちだったのですが、コロナウイルスにかかっていました・・・&lt;br&gt;
+正直今月はチャレンジどころではなく行動記録も途中から断念してしまったため、来月に延期します。&lt;/p&gt;
+&lt;h2 id=&#34;コロナについて&#34;&gt;コロナについて&lt;/h2&gt;
+&lt;p&gt;ざっくりですが、以下のような流れでした。&lt;br&gt;
+自分は咳がとてもとてもしんどかったです。。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;3月の終わりに喉の痛みと咳と微熱で会社を何日か休む
+&lt;ul&gt;
+&lt;li&gt;このときはPCR陰性&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;喉の痛みは回復したが、咳はずっと残っていた&lt;/li&gt;
+&lt;li&gt;咳止めなどもらうが治らず。&lt;/li&gt;
+&lt;li&gt;4/10くらいに急に高熱(39度くらい)が出て会社を休む
+&lt;ul&gt;
+&lt;li&gt;抗原検査で陽性&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;保健所から連絡を待ち、翌々日からホテル療養&lt;/li&gt;
+&lt;li&gt;発症から5日後くらいに少し咳など落ち着いてきて起き上がれるレベルに&lt;/li&gt;
+&lt;li&gt;予定日通りホテルから出所したが、咳が再発
+&lt;ul&gt;
+&lt;li&gt;喘息などで使う薬で咳がおさまった&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;5月入ったが、薬がないとまだ咳が出る状況&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;前回のから引き続きで、平均して 2 時前にベッドに入るチャレンジをします！&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年3月〜Todoist遅延0チャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-03-challenge/</link>
       <pubDate>Sat, 02 Apr 2022 11:45:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-03-challenge/</guid>
-      <description>この企画の説明  Todoist というアプリでその日やることを管理しているのですが、最近結構管理がぐーたらになってきたので日を跨いでタスクを繰り越さないようにします。  無理そうならはやめに期限を変えたりなんなり対応する    結果 🎉達成🎉
-今月は後半でものすごく体調を崩してしまったため、ちょっと後半は何もしない日などでましたが、その日の午前中とかにぱっぱとやらなきゃいけないことやったりする動きできたのでよかったかなと思います。
-今月の時間の使い方 先月から続けている時間の使い方の記録を続けています。
-平日 休日 もう少し個人開発の時間とりたいですね。 休日の睡眠が多いのは寝込んでた日があったからですね、、健康大事。
- 就寝の平均時間  平日 2:59 休日 3:18   起床の平均時間  平日 10:53 休日 11:45   睡眠の平均時間  平日 8:00 休日 8:20    生活リズムがよくない。。
-来月 毎日 2 時前にベッドに入るチャレンジをします！</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Todoist というアプリでその日やることを管理しているのですが、最近結構管理がぐーたらになってきたので日を跨いでタスクを繰り越さないようにします。
+&lt;ul&gt;
+&lt;li&gt;無理そうならはやめに期限を変えたりなんなり対応する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;今月は後半でものすごく体調を崩してしまったため、ちょっと後半は何もしない日などでましたが、その日の午前中とかにぱっぱとやらなきゃいけないことやったりする動きできたのでよかったかなと思います。&lt;/p&gt;
+&lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
+&lt;p&gt;先月から続けている時間の使い方の記録を続けています。&lt;/p&gt;
+&lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-03-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-03-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;もう少し個人開発の時間とりたいですね。
+休日の睡眠が多いのは寝込んでた日があったからですね、、健康大事。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;就寝の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 2:59&lt;/li&gt;
+&lt;li&gt;休日 3:18&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;起床の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 10:53&lt;/li&gt;
+&lt;li&gt;休日 11:45&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;睡眠の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 8:00&lt;/li&gt;
+&lt;li&gt;休日 8:20&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;生活リズムがよくない。。&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;毎日 2 時前にベッドに入るチャレンジをします！&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年2月〜毎日ストレッチチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-02-challenge/</link>
       <pubDate>Mon, 28 Feb 2022 23:21:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-02-challenge/</guid>
-      <description>この企画の説明  毎日ストレッチする  リモートで腰ちょっと痛くなってきた もともと坐骨神経痛なったりと腰弱めなのを改善したい    結果 🎉達成🎉
-ストレッチした結果、今月は坐骨神経痛を一度も発症することなく終えることができました・・・！
-旅行にいったときに布団が固くて腰痛くなったのはありましたが、それ以外は快調だったので一定効果ありそうです。
-寝る前にやるのは面倒でしたが、お風呂上がりにやるのが自分は向いていました。
-ただ、一部頑張りすぎてこれまたもともと弱かった股関節をちょっと痛めたりしました・・・
-毎日のルーティンが増えてる気もしますが健康のために継続しようと思っています。
-今月の時間の使い方 先月から続けている時間の使い方の記録を続けています。
-平日 休日  就寝の平均時間  平日 2:17 休日 2:20   起床の平均時間  平日 10:28 休日 10:22   睡眠の平均時間  平日 8:03 休日 8:12    どっちも先月よりは改善されててよかった。
-来月 Todoistのタスク遅延ゼロを目指します！</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;毎日ストレッチする
+&lt;ul&gt;
+&lt;li&gt;リモートで腰ちょっと痛くなってきた&lt;/li&gt;
+&lt;li&gt;もともと坐骨神経痛なったりと腰弱めなのを改善したい&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;ストレッチした結果、今月は坐骨神経痛を一度も発症することなく終えることができました・・・！&lt;br&gt;
+旅行にいったときに布団が固くて腰痛くなったのはありましたが、それ以外は快調だったので一定効果ありそうです。&lt;/p&gt;
+&lt;p&gt;寝る前にやるのは面倒でしたが、お風呂上がりにやるのが自分は向いていました。&lt;/p&gt;
+&lt;p&gt;ただ、一部頑張りすぎてこれまたもともと弱かった股関節をちょっと痛めたりしました・・・&lt;br&gt;
+毎日のルーティンが増えてる気もしますが健康のために継続しようと思っています。&lt;/p&gt;
+&lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
+&lt;p&gt;先月から続けている時間の使い方の記録を続けています。&lt;/p&gt;
+&lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-02-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-02-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;就寝の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 2:17&lt;/li&gt;
+&lt;li&gt;休日 2:20&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;起床の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 10:28&lt;/li&gt;
+&lt;li&gt;休日 10:22&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;睡眠の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 8:03&lt;/li&gt;
+&lt;li&gt;休日 8:12&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;どっちも先月よりは改善されててよかった。&lt;/p&gt;
+&lt;h2 id=&#34;来月&#34;&gt;来月&lt;/h2&gt;
+&lt;p&gt;Todoistのタスク遅延ゼロを目指します！&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2022年1月〜行動記録チャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2022-01-challenge/</link>
       <pubDate>Sun, 06 Feb 2022 23:21:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2022-01-challenge/</guid>
-      <description>この企画の説明  その日の行動を全て記録する 記録した時間をもとに時間の使い方を考察してみる  結果 🎉達成🎉
-サマリとしては以下のようになりました。
- 習慣化できてよかった・・・！ 仕事の平均時間  平日 9:35   就寝の平均時間(遅すぎ)  平日 3:42 休日 2:46   起床の平均時間(遅すぎ)  平日 10:40 休日 12:00   その他時間  ビートマニア 2:19 競プロ 2:04    感想など  平日と休日で結構傾向違うのも面白かった  平日 休日  時間を記録することで無駄な時間を減らそうという意識が働いた  これでも無駄な時間が結構減っている気がする   個人開発に費やせている時間が少ないのに課題感をもちはじめた  今マイブームで競プロにハマっている影響もある気がしますが、もう少し割合を増やしていきたいです。   睡眠時刻と休日の起床時刻に深刻な問題があります。。。  成果物 結果を集計するスプシ。テンプレ化したので翌月以降は入力も集計も楽になるはず</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;その日の行動を全て記録する&lt;/li&gt;
+&lt;li&gt;記録した時間をもとに時間の使い方を考察してみる&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;p&gt;サマリとしては以下のようになりました。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;average&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/1day_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;習慣化できてよかった・・・！&lt;/li&gt;
+&lt;li&gt;仕事の平均時間
+&lt;ul&gt;
+&lt;li&gt;平日 9:35&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;就寝の平均時間(遅すぎ)
+&lt;ul&gt;
+&lt;li&gt;平日 3:42&lt;/li&gt;
+&lt;li&gt;休日 2:46&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;起床の平均時間(遅すぎ)
+&lt;ul&gt;
+&lt;li&gt;平日 10:40&lt;/li&gt;
+&lt;li&gt;休日 12:00&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;その他時間
+&lt;ul&gt;
+&lt;li&gt;ビートマニア 2:19&lt;/li&gt;
+&lt;li&gt;競プロ 2:04&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;感想など&#34;&gt;感想など&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;平日と休日で結構傾向違うのも面白かった&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;時間を記録することで無駄な時間を減らそうという意識が働いた
+&lt;ul&gt;
+&lt;li&gt;これでも無駄な時間が結構減っている気がする&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;個人開発に費やせている時間が少ないのに課題感をもちはじめた
+&lt;ul&gt;
+&lt;li&gt;今マイブームで競プロにハマっている影響もある気がしますが、もう少し割合を増やしていきたいです。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;睡眠時刻と休日の起床時刻に深刻な問題があります。。。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;成果物&#34;&gt;成果物&lt;/h2&gt;
+&lt;p&gt;結果を集計するスプシ。テンプレ化したので翌月以降は入力も集計も楽になるはず&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2021年12月〜7時起きチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2021-12-challenge/</link>
       <pubDate>Sat, 01 Jan 2022 20:00:05 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2021-12-challenge/</guid>
-      <description>この企画の説明  まいにち12時頃寝て7時に起きることでプライベートの活動時間を長くする  現在は平均9時間睡眠程度   長くなった活動時間で個人での開発の時間をたくさん確保したい  結果 😭失敗😭
- 起きなきゃ・・・という意識が芽生えるが何も変わらず  たまに7時に起きられても、結局二度寝して意味なし   はやく寝ても起きる時間が変わらず、結局たくさん寝た1ヶ月になってしまった  感想など  行為を行えばOK系のミッションとは違って、難易度が相当高かった  特にリモートなのも難易度が上がった要因な気がする。 8時に出社するとかの方がまだ難易度は下がりそう。 12時に寝る、とかの方がよかったかもしれない。   朝を有効活用したいのと、睡眠時間を7-8時間程度に抑えたいのでリベンジしたい。 時間の有効活用という観点では、負い目からか長く寝た割には学習などにも時間を使えたのでそこはよかったかも。。  成果物 なし・・・</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;まいにち12時頃寝て7時に起きることでプライベートの活動時間を長くする
+&lt;ul&gt;
+&lt;li&gt;現在は平均9時間睡眠程度&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;長くなった活動時間で個人での開発の時間をたくさん確保したい&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;😭&lt;strong&gt;失敗&lt;/strong&gt;😭&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;起きなきゃ・・・という意識が芽生えるが何も変わらず
+&lt;ul&gt;
+&lt;li&gt;たまに7時に起きられても、結局二度寝して意味なし&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;はやく寝ても起きる時間が変わらず、結局たくさん寝た1ヶ月になってしまった&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;感想など&#34;&gt;感想など&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;行為を行えばOK系のミッションとは違って、難易度が相当高かった
+&lt;ul&gt;
+&lt;li&gt;特にリモートなのも難易度が上がった要因な気がする。&lt;/li&gt;
+&lt;li&gt;8時に出社するとかの方がまだ難易度は下がりそう。&lt;/li&gt;
+&lt;li&gt;12時に寝る、とかの方がよかったかもしれない。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;朝を有効活用したいのと、睡眠時間を7-8時間程度に抑えたいのでリベンジしたい。&lt;/li&gt;
+&lt;li&gt;時間の有効活用という観点では、負い目からか長く寝た割には学習などにも時間を使えたのでそこはよかったかも。。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;成果物&#34;&gt;成果物&lt;/h2&gt;
+&lt;p&gt;なし・・・&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2021年11月〜毎日リングフィットチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2021-11-challenge/</link>
       <pubDate>Wed, 01 Dec 2021 08:55:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2021-11-challenge/</guid>
-      <description>この企画の説明 まいにちリングフィットアドベンチャーで運動をする。 在宅勤務が続き、腰を中心に疲れが溜まりやすくなっている自覚があり、 天候の影響を受けないリングフィットアドベンチャーで健康を維持する狙い。
-リング強度、運動負荷はMAXで行う。
-結果 🎉達成🎉
- 毎日30分程度行いました World8の途中までいきました  感想など  腰や肩の疲れはだいぶ改善された  姿勢よく座れる椅子もほしい気がする。   全体的にちょっとしゅっとした  肩周りとかお腹周りとか1ヶ月だけでも変わった実感があります。1ヶ月じゃムキムキにはなりませんがハリみたいなのはでてきた   運動負荷30の弊害もあった  フィットネスジム(?)の翌日が地獄  スクワット30回は不可能   バンザイコシフリ、アームツイストみたいな楽なやつに頼りがち  まあやらないよりはいいかと自分に言い聞かせてました     1ヶ月の中でもだんだん体力がついてきて、後半はプレイ時間が少しずつ長くなっていった 毎日じゃなくても週2ペースくらいでは続けていきたい(結構楽しい) 2回目の30 days challengeもできて少しずつ自信に繋がってる気がする  成果物 自分の肉体(?)</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;p&gt;まいにちリングフィットアドベンチャーで運動をする。
+在宅勤務が続き、腰を中心に疲れが溜まりやすくなっている自覚があり、
+天候の影響を受けないリングフィットアドベンチャーで健康を維持する狙い。&lt;/p&gt;
+&lt;p&gt;リング強度、運動負荷はMAXで行う。&lt;/p&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;毎日30分程度行いました&lt;/li&gt;
+&lt;li&gt;World8の途中までいきました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;感想など&#34;&gt;感想など&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;腰や肩の疲れはだいぶ改善された
+&lt;ul&gt;
+&lt;li&gt;姿勢よく座れる椅子もほしい気がする。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;全体的にちょっとしゅっとした
+&lt;ul&gt;
+&lt;li&gt;肩周りとかお腹周りとか1ヶ月だけでも変わった実感があります。1ヶ月じゃムキムキにはなりませんがハリみたいなのはでてきた&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;運動負荷30の弊害もあった
+&lt;ul&gt;
+&lt;li&gt;フィットネスジム(?)の翌日が地獄
+&lt;ul&gt;
+&lt;li&gt;スクワット30回は不可能&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;バンザイコシフリ、アームツイストみたいな楽なやつに頼りがち
+&lt;ul&gt;
+&lt;li&gt;まあやらないよりはいいかと自分に言い聞かせてました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;1ヶ月の中でもだんだん体力がついてきて、後半はプレイ時間が少しずつ長くなっていった&lt;/li&gt;
+&lt;li&gt;毎日じゃなくても週2ペースくらいでは続けていきたい(結構楽しい)&lt;/li&gt;
+&lt;li&gt;2回目の30 days challengeもできて少しずつ自信に繋がってる気がする&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;成果物&#34;&gt;成果物&lt;/h2&gt;
+&lt;p&gt;自分の肉体(?)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>2021年10月〜毎日ACチャレンジ〜</title>
       <link>https://okaponta.github.io/profile/posts/2021-10-challenge/</link>
       <pubDate>Sun, 31 Oct 2021 08:30:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/posts/2021-10-challenge/</guid>
-      <description>この企画の説明 AtCoderで適当な難易度の問題をとにかく毎日解く。
-今Goを勉強し始めなので、文法の定着もかねてGoで実装する予定。
-ずーっと放置してたAtCoderもこれを機にきちんと取り組みたいなというお気持ち
-結果 🎉達成🎉
- 灰レート +40AC 茶レート +9AC 緑レート +7AC  感想など  技術的なおはなし  Goの文法は結構スラスラかけるようになっていた そもそもの競プロ力が低い。ので、いきなり緑レートの問題とか解くのではなく、勉強する傍かんたんな問題のACを重ねる方が効率が良い気がした。 競プロの勉強という観点ではPythonかC++かRustがいいと思う。サンプルコードたくさんある。   毎日ACできたことよりも、コードを書くことを習慣化できたのがよかった。  エンジニアでいるうちはまいにちコミットするのを習慣化していきたい   1ヶ月チャレンジ、ほどよくきついけど頑張れば乗り切れるのでこれからも続けていきたい。  成果物 https://github.com/okaponta/atcoder-go</description>
+      <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
+&lt;p&gt;AtCoderで適当な難易度の問題をとにかく毎日解く。&lt;br&gt;
+今Goを勉強し始めなので、文法の定着もかねてGoで実装する予定。&lt;br&gt;
+ずーっと放置してたAtCoderもこれを機にきちんと取り組みたいなというお気持ち&lt;/p&gt;
+&lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
+&lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;灰レート +40AC&lt;/li&gt;
+&lt;li&gt;茶レート +9AC&lt;/li&gt;
+&lt;li&gt;緑レート +7AC&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;感想など&#34;&gt;感想など&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;技術的なおはなし
+&lt;ul&gt;
+&lt;li&gt;Goの文法は結構スラスラかけるようになっていた&lt;/li&gt;
+&lt;li&gt;そもそもの競プロ力が低い。ので、いきなり緑レートの問題とか解くのではなく、勉強する傍かんたんな問題のACを重ねる方が効率が良い気がした。&lt;/li&gt;
+&lt;li&gt;競プロの勉強という観点では&lt;code&gt;Python&lt;/code&gt;か&lt;code&gt;C++&lt;/code&gt;か&lt;code&gt;Rust&lt;/code&gt;がいいと思う。サンプルコードたくさんある。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;毎日ACできたことよりも、コードを書くことを習慣化できたのがよかった。
+&lt;ul&gt;
+&lt;li&gt;エンジニアでいるうちはまいにちコミットするのを習慣化していきたい&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;1ヶ月チャレンジ、ほどよくきついけど頑張れば乗り切れるのでこれからも続けていきたい。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;成果物&#34;&gt;成果物&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/okaponta/atcoder-go&#34;&gt;https://github.com/okaponta/atcoder-go&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

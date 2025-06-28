@@ -34,3 +34,4 @@ To Be Updated...
 
  - 2020/02/16 [Object Oriented Conference](https://fortee.jp/object-oriented-conference-2020/proposal/68aed814-c5b4-4662-bcc3-40345ad09612)
  - 2020/06/26 [オブジェクト指向LT会](https://rakus.connpass.com/event/178556/)
+ - 2025/02/04 [RECRUIT TECH CONFERENCE 2025プレイベント](https://speakerdeck.com/recruitengineers/recruit-tech-conference-2025-pre-event_okamoto)

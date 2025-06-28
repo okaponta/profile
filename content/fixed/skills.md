@@ -16,8 +16,7 @@ ShowPostNavLinks: false
 - Mac
   - 現職で使用。プライベートも基本的にはこっち。
 - Linux
-  - アプリケーションをLinux上で動くようにする部分などを新卒のときは行った。
-  - また、デプロイが手動だったので手順書とかたくさん作りました・・・
+  - キャリアの最初の方はオンプレ環境だったのでよく触っていました
 
 ## Language
 
@@ -25,7 +24,7 @@ ShowPostNavLinks: false
 
 新卒の会社の研修ではじめて触ったプログラミング言語です。実務経験としては一番長いです。  
 新卒の会社で自社フレームワーク、二社目ではSpringBootにて開発。  
-性能チューニングとかも経験あり。
+性能チューニングなども経験あり。
 
 ### Kotlin
 
@@ -36,27 +35,16 @@ ShowPostNavLinks: false
 
 Salesforceのフロント開発にて触ったのが真面目に触った最初の案件でした。  
 二社目ではReact/Reduxでもう少し本格的に画面の作り込みなどを行うようになりました。  
-趣味でつくったものたち
-
- - https://github.com/okaponta/mute-meet
 
 ### Rust
 
 趣味で触っている程度です。  
 競プロはRustにてやっています。リポジトリは[こちら](https://github.com/okaponta/atcoder-rust)  
-趣味でつくったものたち↓
-
- - https://github.com/okaponta/slack-vacation
 
 ### Go
 
 こちらも趣味で触っている程度です。  
 二社目にて周囲とのレベル差に驚愕して、とりあえずJava以外の言語も習得しようと思って勉強しはじめたのがきっかけでした。  
-趣味で作ったものたち↓
-
- - https://github.com/okaponta/slack-kintai
- - https://github.com/okaponta/tweeter
- - https://github.com/okaponta/bluebench-cli
 
 ## Infrastructure
 
@@ -86,3 +74,14 @@ JIRA, Confluenceなどなど。
 - 簿記二級
 - 応用情報
 - TOEIC950点
+
+### 趣味ツールまとめ
+
+- slackツール系
+ - https://github.com/okaponta/slack-kintai
+ - https://github.com/okaponta/slack-vacation
+- chrome拡張機能
+ - https://github.com/okaponta/mute-meet
+- その他
+ - https://github.com/okaponta/tweeter
+ - https://github.com/okaponta/bluebench-cli

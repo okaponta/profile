@@ -5,9 +5,12 @@
     <link>https://okaponta.github.io/profile/categories/</link>
     <description>Recent content in Categories on Okaponta</description>
     <image>
+      <title>Okaponta</title>
       <url>https://okaponta.github.io/profile/profile.jpg</url>
       <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator><atom:link href="https://okaponta.github.io/profile/categories/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en</language>
+    <atom:link href="https://okaponta.github.io/profile/categories/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

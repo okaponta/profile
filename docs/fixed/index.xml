@@ -5,67 +5,200 @@
     <link>https://okaponta.github.io/profile/fixed/</link>
     <description>Recent content in Fixeds on Okaponta</description>
     <image>
+      <title>Okaponta</title>
       <url>https://okaponta.github.io/profile/profile.jpg</url>
       <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Sat, 25 Sep 2021 23:12:10 +0900</lastBuildDate><atom:link href="https://okaponta.github.io/profile/fixed/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 25 Sep 2021 23:12:10 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/fixed/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Works</title>
       <link>https://okaponta.github.io/profile/fixed/works/</link>
       <pubDate>Sat, 25 Sep 2021 23:12:10 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/fixed/works/</guid>
-      <description>To Be Updated&amp;hellip;
-Qiita 細々アウトプットはQiitaにて行っています。
- https://qiita.com/okaponta_  Zenn まとまったナレッジはZennにて行っています。
- https://zenn.dev/okaponta  Translation 翻訳した記事です。
-Martin Fowler&amp;rsquo;s Bliki  境界づけられたコンテキスト DDDにおける集約  Presentation  2020/02/16 Object Oriented Conference 2020/06/26 オブジェクト指向LT会  </description>
+      <description>&lt;p&gt;To Be Updated&amp;hellip;&lt;/p&gt;
+&lt;h2 id=&#34;qiita&#34;&gt;Qiita&lt;/h2&gt;
+&lt;p&gt;細々アウトプットはQiitaにて行っています。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://qiita.com/okaponta&#34;&gt;https://qiita.com/okaponta&lt;/a&gt;_&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;zenn&#34;&gt;Zenn&lt;/h2&gt;
+&lt;p&gt;まとまったナレッジはZennにて行っています。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://zenn.dev/okaponta&#34;&gt;https://zenn.dev/okaponta&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;translation&#34;&gt;Translation&lt;/h2&gt;
+&lt;p&gt;翻訳した記事です。&lt;/p&gt;
+&lt;h3 id=&#34;martin-fowlers-bliki&#34;&gt;Martin Fowler&amp;rsquo;s Bliki&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://bliki-ja.github.io/BoundedContext/&#34;&gt;境界づけられたコンテキスト&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://bliki-ja.github.io/DDD_Aggregate/&#34;&gt;DDDにおける集約&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;presentation&#34;&gt;Presentation&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;2020/02/16 &lt;a href=&#34;https://fortee.jp/object-oriented-conference-2020/proposal/68aed814-c5b4-4662-bcc3-40345ad09612&#34;&gt;Object Oriented Conference&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2020/06/26 &lt;a href=&#34;https://rakus.connpass.com/event/178556/&#34;&gt;オブジェクト指向LT会&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;2025/02/04 &lt;a href=&#34;https://speakerdeck.com/recruitengineers/recruit-tech-conference-2025-pre-event_okamoto&#34;&gt;RECRUIT TECH CONFERENCE 2025プレイベント&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Skills</title>
       <link>https://okaponta.github.io/profile/fixed/skills/</link>
       <pubDate>Fri, 24 Sep 2021 19:40:02 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/fixed/skills/</guid>
-      <description>スキル詳細版です。
-OS  Win  新卒で入った会社で使用。Windows版Excelのショートカットは無駄に詳しいです笑   Mac  現職で使用。プライベートも基本的にはこっち。   Linux  アプリケーションをLinux上で動くようにする部分などを新卒のときは行った。 また、デプロイが手動だったので手順書とかたくさん作りました・・・    Language Java 新卒の会社の研修ではじめて触ったプログラミング言語です。実務経験としては一番長いです。
-新卒の会社で自社フレームワーク、二社目ではSpringBootにて開発。
-性能チューニングとかも経験あり。
-Kotlin サーバーサイドとしてKotlinを使ってます。
-実務ではSpringBootで使っています。
-JavaScript(TypeScript) Salesforceのフロント開発にて触ったのが真面目に触った最初の案件でした。
-二社目ではReact/Reduxでもう少し本格的に画面の作り込みなどを行うようになりました。
-趣味でつくったものたち
- https://github.com/okaponta/mute-meet  Rust 趣味で触っている程度です。
-競プロはRustにてやっています。リポジトリはこちら
-趣味でつくったものたち↓
- https://github.com/okaponta/slack-vacation  Go こちらも趣味で触っている程度です。
-二社目にて周囲とのレベル差に驚愕して、とりあえずJava以外の言語も習得しようと思って勉強しはじめたのがきっかけでした。
-趣味で作ったものたち↓
- https://github.com/okaponta/slack-kintai https://github.com/okaponta/tweeter https://github.com/okaponta/bluebench-cli  Infrastructure AWS ひととおりは触ったことあると思います。
-VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch, EventBridge, CodeDeploy, CloudFormation, AmazonConnectなどなど
-terraform AWSのリソース管理に使用した経験あり。</description>
+      <description>&lt;p&gt;スキル詳細版です。&lt;/p&gt;
+&lt;h2 id=&#34;os&#34;&gt;OS&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Win
+&lt;ul&gt;
+&lt;li&gt;新卒で入った会社で使用。Windows版Excelのショートカットは無駄に詳しいです笑&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Mac
+&lt;ul&gt;
+&lt;li&gt;現職で使用。プライベートも基本的にはこっち。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux
+&lt;ul&gt;
+&lt;li&gt;キャリアの最初の方はオンプレ環境だったのでよく触っていました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;language&#34;&gt;Language&lt;/h2&gt;
+&lt;h3 id=&#34;java&#34;&gt;Java&lt;/h3&gt;
+&lt;p&gt;新卒の会社の研修ではじめて触ったプログラミング言語です。実務経験としては一番長いです。&lt;br&gt;
+新卒の会社で自社フレームワーク、二社目ではSpringBootにて開発。&lt;br&gt;
+性能チューニングなども経験あり。&lt;/p&gt;
+&lt;h3 id=&#34;kotlin&#34;&gt;Kotlin&lt;/h3&gt;
+&lt;p&gt;サーバーサイドとしてKotlinを使ってます。&lt;br&gt;
+実務ではSpringBootで使っています。&lt;/p&gt;
+&lt;h3 id=&#34;javascripttypescript&#34;&gt;JavaScript(TypeScript)&lt;/h3&gt;
+&lt;p&gt;Salesforceのフロント開発にて触ったのが真面目に触った最初の案件でした。&lt;br&gt;
+二社目ではReact/Reduxでもう少し本格的に画面の作り込みなどを行うようになりました。&lt;/p&gt;
+&lt;h3 id=&#34;rust&#34;&gt;Rust&lt;/h3&gt;
+&lt;p&gt;趣味で触っている程度です。&lt;br&gt;
+競プロはRustにてやっています。リポジトリは&lt;a href=&#34;https://github.com/okaponta/atcoder-rust&#34;&gt;こちら&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;go&#34;&gt;Go&lt;/h3&gt;
+&lt;p&gt;こちらも趣味で触っている程度です。&lt;br&gt;
+二社目にて周囲とのレベル差に驚愕して、とりあえずJava以外の言語も習得しようと思って勉強しはじめたのがきっかけでした。&lt;/p&gt;
+&lt;h2 id=&#34;infrastructure&#34;&gt;Infrastructure&lt;/h2&gt;
+&lt;h3 id=&#34;aws&#34;&gt;AWS&lt;/h3&gt;
+&lt;p&gt;ひととおりは触ったことあると思います。&lt;br&gt;
+VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch, EventBridge, CodeDeploy, CloudFormation, AmazonConnectなどなど&lt;/p&gt;
+&lt;h3 id=&#34;terraform&#34;&gt;terraform&lt;/h3&gt;
+&lt;p&gt;AWSのリソース管理に使用した経験あり。&lt;br&gt;
+個人のリソースもterraformに移行したい・・・&lt;/p&gt;
+&lt;h2 id=&#34;others&#34;&gt;Others&lt;/h2&gt;
+&lt;h3 id=&#34;競プロ&#34;&gt;競プロ&lt;/h3&gt;
+&lt;p&gt;趣味ではじめました！AtCoderのコンテストに出場したりしてます。&lt;br&gt;
+マイページは&lt;a href=&#34;https://atcoder.jp/users/okaponta&#34;&gt;こちら&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;ツールたち&#34;&gt;ツールたち&lt;/h3&gt;
+&lt;p&gt;JIRA, Confluenceなどなど。&lt;/p&gt;
+&lt;h3 id=&#34;資格とか&#34;&gt;資格とか&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;簿記二級&lt;/li&gt;
+&lt;li&gt;応用情報&lt;/li&gt;
+&lt;li&gt;TOEIC950点&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;趣味ツールまとめ&#34;&gt;趣味ツールまとめ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;slackツール系&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/okaponta/slack-kintai&#34;&gt;https://github.com/okaponta/slack-kintai&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/okaponta/slack-vacation&#34;&gt;https://github.com/okaponta/slack-vacation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;chrome拡張機能&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/okaponta/mute-meet&#34;&gt;https://github.com/okaponta/mute-meet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;その他&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/okaponta/tweeter&#34;&gt;https://github.com/okaponta/tweeter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/okaponta/bluebench-cli&#34;&gt;https://github.com/okaponta/bluebench-cli&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Profile</title>
       <link>https://okaponta.github.io/profile/fixed/profile/</link>
       <pubDate>Fri, 24 Sep 2021 18:20:02 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/fixed/profile/</guid>
-      <description>ご訪問ありがとうございます！😃
-ソフトウェアエンジニアやってる@Okapontaです。
-職歴、技術セット、大学などは下の方に記載しています。
-もともとはPMになりたいという思考だったのですが、社会人4年目にてスクラム開発で行っていたPJにてエンジニアの楽しさに気づき、そこからはエンジニア思考で現在に至ります。
-インフラからフロントまでなんでもやりますが、サーバーサイドが一番経験もあります。
-現在の目標は、最強💪のソフトウェアエンジニアです。笑。
-お仕事の相談はtwitterかメールにて待ってます🙇
-Experiences 職歴とやってきたことの概要です。
- 2016-2021 シンプレクス株式会社  開発者/テスター @ 為替のダークプール 何でも屋 @ 仮想通貨のディーリングシステム導入PJ  要件定義/客先説明/開発/運用などなど   運用保守リーダー @ 上記プロダクト メンター @ 新人研修 スクラム開発チーム @ 仮想通貨の自社プロダクト 開発リーダー @ Salesforceを用いた保険のフロント移行PJ   2021-現在 株式会社リクルート  開発者 @ オーダーエントリーシステム開発    Skills スキル概要です。詳細版についてはこちらをご覧ください。
- OS  Win / Mac / Linux   Language  実務経験あり  Java Kotlin TypeScript その他ちまちまと   お勉強中  Rust Go Python     Other  AWSは結構使ってます 10人ほどのチームのマネジメント経験あり。ですが、今はあまりやりたくないです。 AtCoder 水(Rust) TOEIC 950    Education 主に磁性錯体の研究をしていました。</description>
+      <description>&lt;p&gt;ご訪問ありがとうございます！😃&lt;br&gt;
+ソフトウェアエンジニアやってる&lt;a href=&#34;https://github.com/okaponta&#34;&gt;@Okaponta&lt;/a&gt;です。&lt;/p&gt;
+&lt;p&gt;職歴、技術セット、大学などは下の方に記載しています。&lt;/p&gt;
+&lt;p&gt;もともとはPMになりたいという思考だったのですが、社会人4年目にてスクラム開発で行っていたPJにてエンジニアの楽しさに気づき、そこからはエンジニア思考で現在に至ります。&lt;/p&gt;
+&lt;p&gt;インフラからフロントまでなんでもやりますが、サーバーサイドが一番経験もあります。&lt;br&gt;
+現在の目標は、最強💪のソフトウェアエンジニアです。笑。&lt;/p&gt;
+&lt;p&gt;お仕事の相談は&lt;a href=&#34;https://twitter.com/okaponta_&#34;&gt;twitter&lt;/a&gt;かメールにて待ってます🙇&lt;/p&gt;
+&lt;h2 id=&#34;experiences&#34;&gt;Experiences&lt;/h2&gt;
+&lt;p&gt;職歴とやってきたことの概要です。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2016-2021 シンプレクス株式会社
+&lt;ul&gt;
+&lt;li&gt;開発者/テスター @ 為替のダークプール&lt;/li&gt;
+&lt;li&gt;何でも屋 @ 仮想通貨のディーリングシステム導入PJ
+&lt;ul&gt;
+&lt;li&gt;要件定義/客先説明/開発/運用などなど&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;運用保守リーダー @ 上記プロダクト&lt;/li&gt;
+&lt;li&gt;メンター @ 新人研修&lt;/li&gt;
+&lt;li&gt;スクラム開発チーム @ 仮想通貨の自社プロダクト&lt;/li&gt;
+&lt;li&gt;開発リーダー @ Salesforceを用いた保険のフロント移行PJ&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;2021-現在 株式会社リクルート
+&lt;ul&gt;
+&lt;li&gt;開発者 @ オーダーエントリーシステム&lt;/li&gt;
+&lt;li&gt;開発リーダー @ POSレジ向けモバイルオーダー開発&lt;/li&gt;
+&lt;li&gt;開発リーダー @ モバイルオーダー&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;
+&lt;p&gt;スキル概要です。詳細版については&lt;a href=&#34;https://okaponta.github.io/profile/fixed/skills/&#34;&gt;こちら&lt;/a&gt;をご覧ください。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OS
+&lt;ul&gt;
+&lt;li&gt;Win / Mac / Linux&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Language
+&lt;ul&gt;
+&lt;li&gt;実務経験あり
+&lt;ul&gt;
+&lt;li&gt;Java&lt;/li&gt;
+&lt;li&gt;Kotlin&lt;/li&gt;
+&lt;li&gt;TypeScript&lt;/li&gt;
+&lt;li&gt;Python&lt;/li&gt;
+&lt;li&gt;その他ちまちまと&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;趣味でちょくちょく
+&lt;ul&gt;
+&lt;li&gt;Rust&lt;/li&gt;
+&lt;li&gt;Go&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Other
+&lt;ul&gt;
+&lt;li&gt;AWSは結構使ってます&lt;/li&gt;
+&lt;li&gt;AtCoder 青(Rust)&lt;/li&gt;
+&lt;li&gt;TOEIC 950&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;
+&lt;p&gt;主に磁性錯体の研究をしていました。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2010-2014 東京大学理学部化学科&lt;/li&gt;
+&lt;li&gt;2014-2016 東京大学大学院理学系研究科化学専攻&lt;br&gt;
+以下の論文に関わりました。
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.nature.com/articles/s41557-020-0427-2&#34;&gt;&amp;ldquo;A photoswitchable polar crystal that exhibits superionic conduction&amp;rdquo;&lt;/a&gt;, &lt;em&gt;Nature Chemistry&lt;/em&gt;, 12, 338-344 (2020).&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.sciencedirect.com/science/article/abs/pii/S1387700317309796&#34;&gt;&amp;ldquo;Vanadium pentacyanonitrosylmolybdate-based magnet exhibiting a high magnetic ordering temperature of 200 K&amp;rdquo;&lt;/a&gt;, Inorg. Chem. Commun., 91, 20-23 (2018).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
-    
   </channel>
 </rss>

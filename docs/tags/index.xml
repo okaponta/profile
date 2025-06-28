@@ -5,46 +5,41 @@
     <link>https://okaponta.github.io/profile/tags/</link>
     <description>Recent content in Tags on Okaponta</description>
     <image>
+      <title>Okaponta</title>
       <url>https://okaponta.github.io/profile/profile.jpg</url>
       <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
-    <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Sun, 19 Jan 2025 18:00:05 +0900</lastBuildDate><atom:link href="https://okaponta.github.io/profile/tags/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 19 Jan 2025 18:00:05 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>annual</title>
+      <title>Annual</title>
       <link>https://okaponta.github.io/profile/tags/annual/</link>
       <pubDate>Sun, 19 Jan 2025 18:00:05 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/tags/annual/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>diary</title>
+      <title>Diary</title>
       <link>https://okaponta.github.io/profile/tags/diary/</link>
       <pubDate>Sun, 19 Jan 2025 18:00:05 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/tags/diary/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>30days challenge</title>
+      <title>30days Challenge</title>
       <link>https://okaponta.github.io/profile/tags/30days-challenge/</link>
       <pubDate>Sun, 11 Dec 2022 12:00:00 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/tags/30days-challenge/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>dairy</title>
+      <title>Dairy</title>
       <link>https://okaponta.github.io/profile/tags/dairy/</link>
       <pubDate>Tue, 21 Sep 2021 03:12:32 +0900</pubDate>
-      
       <guid>https://okaponta.github.io/profile/tags/dairy/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>

@@ -2,7 +2,8 @@ baseURL: "https://okaponta.github.io/profile/"
 canonifyurls: false
 publishDir: "docs"
 title: Okaponta
-paginate: 5
+pagination:
+  pagerSize: 5
 theme: PaperMod
 
 enableEmoji: true
