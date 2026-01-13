@@ -2,43 +2,43 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on Okaponta</title>
-    <link>http://localhost:1313/profile/tags/</link>
+    <link>https://okaponta.github.io/profile/tags/</link>
     <description>Recent content in Tags on Okaponta</description>
     <image>
       <title>Okaponta</title>
-      <url>http://localhost:1313/profile/profile.jpg</url>
-      <link>http://localhost:1313/profile/profile.jpg</link>
+      <url>https://okaponta.github.io/profile/profile.jpg</url>
+      <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
     <generator>Hugo -- 0.147.9</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 11 Jan 2026 18:00:05 +0900</lastBuildDate>
-    <atom:link href="http://localhost:1313/profile/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 13 Jan 2026 09:00:05 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Annual</title>
-      <link>http://localhost:1313/profile/tags/annual/</link>
-      <pubDate>Sun, 11 Jan 2026 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/tags/annual/</guid>
+      <link>https://okaponta.github.io/profile/tags/annual/</link>
+      <pubDate>Tue, 13 Jan 2026 09:00:05 +0900</pubDate>
+      <guid>https://okaponta.github.io/profile/tags/annual/</guid>
       <description></description>
     </item>
     <item>
       <title>Diary</title>
-      <link>http://localhost:1313/profile/tags/diary/</link>
-      <pubDate>Sun, 11 Jan 2026 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/tags/diary/</guid>
+      <link>https://okaponta.github.io/profile/tags/diary/</link>
+      <pubDate>Tue, 13 Jan 2026 09:00:05 +0900</pubDate>
+      <guid>https://okaponta.github.io/profile/tags/diary/</guid>
       <description></description>
     </item>
     <item>
       <title>30days Challenge</title>
-      <link>http://localhost:1313/profile/tags/30days-challenge/</link>
+      <link>https://okaponta.github.io/profile/tags/30days-challenge/</link>
       <pubDate>Sun, 11 Dec 2022 12:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/tags/30days-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/tags/30days-challenge/</guid>
       <description></description>
     </item>
     <item>
       <title>Dairy</title>
-      <link>http://localhost:1313/profile/tags/dairy/</link>
+      <link>https://okaponta.github.io/profile/tags/dairy/</link>
       <pubDate>Tue, 21 Sep 2021 03:12:32 +0900</pubDate>
-      <guid>http://localhost:1313/profile/tags/dairy/</guid>
+      <guid>https://okaponta.github.io/profile/tags/dairy/</guid>
       <description></description>
     </item>
   </channel>

@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Okaponta</title>
-    <link>http://localhost:1313/profile/</link>
+    <link>https://okaponta.github.io/profile/</link>
     <description>Recent content on Okaponta</description>
     <image>
       <title>Okaponta</title>
-      <url>http://localhost:1313/profile/profile.jpg</url>
-      <link>http://localhost:1313/profile/profile.jpg</link>
+      <url>https://okaponta.github.io/profile/profile.jpg</url>
+      <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
     <generator>Hugo -- 0.147.9</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 11 Jan 2026 18:00:05 +0900</lastBuildDate>
-    <atom:link href="http://localhost:1313/profile/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 13 Jan 2026 09:00:05 +0900</lastBuildDate>
+    <atom:link href="https://okaponta.github.io/profile/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2025年振り返り 〜今年は仕事の成長実感を感じることができた〜</title>
-      <link>http://localhost:1313/profile/posts/2025-retro/</link>
-      <pubDate>Sun, 11 Jan 2026 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2025-retro/</guid>
+      <link>https://okaponta.github.io/profile/posts/2025-retro/</link>
+      <pubDate>Tue, 13 Jan 2026 09:00:05 +0900</pubDate>
+      <guid>https://okaponta.github.io/profile/posts/2025-retro/</guid>
       <description>&lt;p&gt;1年の振り返りをしようと思います。&lt;br&gt;
 今年も大きく変化があった1年だったと思います。&lt;/p&gt;
 &lt;p&gt;子供も3歳になり、意思疎通が結構とれるようになって一層楽しく過ごせたり、笑顔を与えてもらうことが増えました。&lt;br&gt;
@@ -26,7 +26,7 @@
 &lt;p&gt;AIの台頭で仕事も前提色々変わったり、そもそも仕事での役割も大きく変わったりと大変ながら楽しく過ごしています。&lt;/p&gt;
 &lt;p&gt;Zenn問答というシリーズもはじめて、IT用語について深掘りもはじめました。AIの登場でこういう学習も理解までの時間は変わりませんが、資料を集めたりする部分の時間は大幅に圧縮できた感じがしますね。&lt;/p&gt;
 &lt;p&gt;ちなみに毎日コードをコミットする習慣、はやめちゃいました。が、意外とちょくちょくはやっていますね。
-&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2025-retro/2025_ghe.png&#34;&gt;&lt;/p&gt;
+&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2025-retro/2025_ghe.png&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
 &lt;h3 id=&#34;1-3月&#34;&gt;1-3月&lt;/h3&gt;
 &lt;p&gt;チームリーダーとして戦略を考えた期間でした。&lt;br&gt;
@@ -63,9 +63,9 @@
     </item>
     <item>
       <title>2024年振り返り 〜今年は仕事の成長実感を感じることができた〜</title>
-      <link>http://localhost:1313/profile/posts/2024-retro/</link>
+      <link>https://okaponta.github.io/profile/posts/2024-retro/</link>
       <pubDate>Sun, 19 Jan 2025 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2024-retro/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2024-retro/</guid>
       <description>&lt;p&gt;1年の振り返りをしようと思います。&lt;br&gt;
 今年はなんだか色々と悩む1年だった気がします。&lt;/p&gt;
 &lt;p&gt;結構子供と過ごす時間が増え、たくさん公園に出向いた気がします。&lt;br&gt;
@@ -73,7 +73,7 @@
 &lt;p&gt;仕事はさらに広い範囲を考える仕事になり、個人的にバリューを発揮するのに悩んだ1年でした。&lt;br&gt;
 抽象的な仕事だとスイッチをいれられなかったり、スイッチをいれたとしてもどうすればいいかわからなかったりと悩むことが多かったです。&lt;/p&gt;
 &lt;p&gt;ちなみに毎日コードをコミットする習慣、は継続して実施できました。エンジニアでいるうちは続けたいですね〜。
-&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2024-retro/2024_ghe.png&#34;&gt;&lt;/p&gt;
+&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2024-retro/2024_ghe.png&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
 &lt;h3 id=&#34;1-3月&#34;&gt;1-3月&lt;/h3&gt;
 &lt;p&gt;チームのリーダーをしつつ案件も色々考慮していててんやわんやしていました。&lt;br&gt;
@@ -105,15 +105,15 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2023年振り返り 〜今年もいい年〜</title>
-      <link>http://localhost:1313/profile/posts/2023-retro/</link>
+      <link>https://okaponta.github.io/profile/posts/2023-retro/</link>
       <pubDate>Sat, 30 Dec 2023 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2023-retro/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2023-retro/</guid>
       <description>&lt;p&gt;1年の振り返りをしようと思います。&lt;br&gt;
 今年は育児がいっぱいいっぱいでしたが、最後の方は少し慣れてきて余裕も生まれてきました。&lt;/p&gt;
 &lt;p&gt;意識としても父親としての自覚がすっかり身についた感があります。&lt;br&gt;
 また、なんか仕事も一定楽しく、コントロールできる範囲が広がったことで心の余裕みたいな部分も増えた気がします。&lt;/p&gt;
 &lt;p&gt;毎日コードをコミットする習慣、今年はきちんと続けられました。コミットログ漏れなく埋まると気持ちいいっすね。
-&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2023-retro/2023_ghe.png&#34;&gt;&lt;/p&gt;
+&lt;img alt=&#34;ghe&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2023-retro/2023_ghe.png&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
 &lt;p&gt;去年からは少し毛色が変わって、チームがどうのこうのと考える時間が増えました。&lt;/p&gt;
 &lt;h3 id=&#34;1-6月&#34;&gt;1-6月&lt;/h3&gt;
@@ -135,9 +135,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年振り返り 〜パパになりました〜</title>
-      <link>http://localhost:1313/profile/posts/2022-retro/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-retro/</link>
       <pubDate>Thu, 16 Mar 2023 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-retro/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-retro/</guid>
       <description>&lt;p&gt;だいぶ遅れましたが、1年の振り返りをしようと思います。
 去年はなんといっても子供の誕生が大きな出来事でした。&lt;/p&gt;
 &lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
@@ -177,9 +177,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年11月〜毎日9時代に起きるチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-11-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-11-challenge/</link>
       <pubDate>Sun, 11 Dec 2022 12:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-11-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-11-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;夜ふかしがちだったので、改めて挑戦&lt;/li&gt;
@@ -196,9 +196,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年10月〜毎週ランニングチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-10-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-10-challenge/</link>
       <pubDate>Sun, 06 Nov 2022 23:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-10-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-10-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;健康のために毎週ランニングをすることにしました&lt;/li&gt;
@@ -221,9 +221,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年9月〜蟻本を4-2まで読み切るチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-09-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-09-challenge/</link>
       <pubDate>Sun, 02 Oct 2022 23:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-09-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-09-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;ずっと読んでるのに終わらない蟻本を力をいれて読もうと今月の課題にしてみました&lt;/li&gt;
@@ -243,9 +243,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年8月〜子供のおむつをできるだけ交換チャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-08-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-08-challenge/</link>
       <pubDate>Sun, 04 Sep 2022 15:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-08-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-08-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;育休中は普通にやっていたおむつ替えを、仕事はじめてからも意識的にやるように掲げました。&lt;/li&gt;
@@ -258,9 +258,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;p&gt;なかなか寝る時間が遅くなっちゃっています。。
 仕事終わって、こどもをお風呂にいれて、、その後に勉強して、趣味の時間・・・って思うとなかなか寝られません。。&lt;/p&gt;
 &lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-08-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-08-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-08-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-08-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;先月よりは改善しましたが、なんか時間の割に寝てる気がしません・・・
 うーん、、、&lt;/p&gt;
 &lt;ul&gt;
@@ -291,9 +291,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年7月〜iPhoneのスクリームタイム1時間チャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-07-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-07-challenge/</link>
       <pubDate>Wed, 10 Aug 2022 15:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-07-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-07-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;スマホを見ている時間が長いなと思ったので1時間に抑えようと試みました。&lt;/li&gt;
@@ -308,9 +308,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;p&gt;なんだかんだ時間の使い方の記録を続けています。&lt;br&gt;
 分類が増えすぎて見にくいので、近々リファクタ予定。&lt;/p&gt;
 &lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-07-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-07-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-07-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-07-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;こどものお風呂後に趣味の時間をずらして生活リズムがまた悪くなりはじめました・・・&lt;br&gt;
 夏休み中に改善予定・・・&lt;/p&gt;
 &lt;ul&gt;
@@ -342,9 +342,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年6月〜YouTubeみないチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-06-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-06-challenge/</link>
       <pubDate>Mon, 04 Jul 2022 18:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-06-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-06-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;YouTubeの閲覧で無駄な時間を過ごしていたので、1ヶ月Youtube見ないようにしました。&lt;/li&gt;
@@ -363,9 +363,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年5月〜平均2時前に寝るチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-05-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-05-challenge/</link>
       <pubDate>Wed, 01 Jun 2022 10:00:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-05-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-05-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;生活リズム改善のために毎日2時前に寝るチャレンジを行いました(リベンジ)&lt;/li&gt;
@@ -383,9 +383,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年4月〜毎日2時前に寝るチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-04-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-04-challenge/</link>
       <pubDate>Sun, 01 May 2022 19:45:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-04-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-04-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;生活リズム改善のために毎日2時前に寝るチャレンジを行いました&lt;/li&gt;
@@ -424,9 +424,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年3月〜Todoist遅延0チャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-03-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-03-challenge/</link>
       <pubDate>Sat, 02 Apr 2022 11:45:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-03-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-03-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Todoist というアプリでその日やることを管理しているのですが、最近結構管理がぐーたらになってきたので日を跨いでタスクを繰り越さないようにします。
@@ -441,9 +441,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
 &lt;p&gt;先月から続けている時間の使い方の記録を続けています。&lt;/p&gt;
 &lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-03-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-03-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-03-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-03-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;もう少し個人開発の時間とりたいですね。
 休日の睡眠が多いのは寝込んでた日があったからですね、、健康大事。&lt;/p&gt;
 &lt;ul&gt;
@@ -472,9 +472,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年2月〜毎日ストレッチチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-02-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-02-challenge/</link>
       <pubDate>Mon, 28 Feb 2022 23:21:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-02-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-02-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;毎日ストレッチする
@@ -494,9 +494,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;h2 id=&#34;今月の時間の使い方&#34;&gt;今月の時間の使い方&lt;/h2&gt;
 &lt;p&gt;先月から続けている時間の使い方の記録を続けています。&lt;/p&gt;
 &lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-02-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-02-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-02-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-02-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;就寝の平均時間
 &lt;ul&gt;
@@ -523,9 +523,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2022年1月〜行動記録チャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2022-01-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2022-01-challenge/</link>
       <pubDate>Sun, 06 Feb 2022 23:21:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2022-01-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2022-01-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;その日の行動を全て記録する&lt;/li&gt;
@@ -534,7 +534,7 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;h2 id=&#34;結果&#34;&gt;結果&lt;/h2&gt;
 &lt;p&gt;🎉&lt;strong&gt;達成&lt;/strong&gt;🎉&lt;/p&gt;
 &lt;p&gt;サマリとしては以下のようになりました。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;average&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-01-challenge/1day_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;average&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/1day_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;習慣化できてよかった・・・！&lt;/li&gt;
 &lt;li&gt;仕事の平均時間
@@ -566,9 +566,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 &lt;li&gt;平日と休日で結構傾向違うのも面白かった&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;平日&#34;&gt;平日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-01-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekday&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/weekday_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;休日&#34;&gt;休日&lt;/h3&gt;
-&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2022-01-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;weekend&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2022-01-challenge/weekend_schedule.png&#34;&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;時間を記録することで無駄な時間を減らそうという意識が働いた
 &lt;ul&gt;
@@ -587,9 +587,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2021年振り返り 〜事業会社へ転職〜</title>
-      <link>http://localhost:1313/profile/posts/2021-retro/</link>
+      <link>https://okaponta.github.io/profile/posts/2021-retro/</link>
       <pubDate>Sat, 08 Jan 2022 18:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2021-retro/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2021-retro/</guid>
       <description>&lt;p&gt;昨年も1年間お疲れ様でした。
 去年は色々と仕事的にもプライベート的にも転機になった1年だったかなぁという気もします。&lt;/p&gt;
 &lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
@@ -613,7 +613,7 @@ slackは便利な一方、自分との対話が必要だったりして集中を
 新卒で入社したシンプレクスは社会人からエンジニアになる人がほとんどで、技術ゴリゴリやってますという新卒が入ってくる環境ではなかったです。リクルートの新卒は大学でも技術を学び、インターンで社会人のいろはも覚えていて、もう完成された状態で入社してきて本当にびっくりでした。&lt;/p&gt;
 &lt;p&gt;自分は社会人になってからパソコン触り始めたんで、正直プログラミング歴とかは新卒のが長いんですよね。。エンジニアを志したのも社会人3-4年目なので技術的なことは年下に学ばせてもらってます・・・本当にいい環境に入れたなぁと心から思います。&lt;/p&gt;
 &lt;p&gt;転職してから、わりかし勝手に色々勉強するようになったり世の中の技術とか学ぶようになりました。&lt;a href=&#34;https://github.com/okaponta&#34;&gt;Github.com&lt;/a&gt;のコミットログみるとモチベが自然と上がってったのが分かりますね・・・&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;test&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/profile/posts/2021-retro/1_2021-github.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;test&#34; loading=&#34;lazy&#34; src=&#34;https://okaponta.github.io/profile/posts/2021-retro/1_2021-github.png&#34;&gt;&lt;/p&gt;
 &lt;p&gt;いい環境に入れた一方、稼ぎはだいぶ減ったので落ち着いたら家賃をもう少し下げたいですね。。&lt;/p&gt;
 &lt;h2 id=&#34;プライベート&#34;&gt;プライベート&lt;/h2&gt;
 &lt;p&gt;ビッグイベントがたくさんありました。&lt;/p&gt;
@@ -633,9 +633,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2021年12月〜7時起きチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2021-12-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2021-12-challenge/</link>
       <pubDate>Sat, 01 Jan 2022 20:00:05 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2021-12-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2021-12-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;まいにち12時頃寝て7時に起きることでプライベートの活動時間を長くする
@@ -672,9 +672,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2021年11月〜毎日リングフィットチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2021-11-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2021-11-challenge/</link>
       <pubDate>Wed, 01 Dec 2021 08:55:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2021-11-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2021-11-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;p&gt;まいにちリングフィットアドベンチャーで運動をする。
 在宅勤務が続き、腰を中心に疲れが溜まりやすくなっている自覚があり、
@@ -721,9 +721,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>2021年10月〜毎日ACチャレンジ〜</title>
-      <link>http://localhost:1313/profile/posts/2021-10-challenge/</link>
+      <link>https://okaponta.github.io/profile/posts/2021-10-challenge/</link>
       <pubDate>Sun, 31 Oct 2021 08:30:00 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/2021-10-challenge/</guid>
+      <guid>https://okaponta.github.io/profile/posts/2021-10-challenge/</guid>
       <description>&lt;h2 id=&#34;この企画の説明&#34;&gt;この企画の説明&lt;/h2&gt;
 &lt;p&gt;AtCoderで適当な難易度の問題をとにかく毎日解く。&lt;br&gt;
 今Goを勉強し始めなので、文法の定着もかねてGoで実装する予定。&lt;br&gt;
@@ -756,9 +756,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>Works</title>
-      <link>http://localhost:1313/profile/fixed/works/</link>
+      <link>https://okaponta.github.io/profile/fixed/works/</link>
       <pubDate>Sat, 25 Sep 2021 23:12:10 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/works/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/works/</guid>
       <description>&lt;p&gt;To Be Updated&amp;hellip;&lt;/p&gt;
 &lt;h2 id=&#34;qiita&#34;&gt;Qiita&lt;/h2&gt;
 &lt;p&gt;細々アウトプットはQiitaにて行っています。&lt;/p&gt;
@@ -786,9 +786,9 @@ slackは便利な一方、自分との対話が必要だったりして集中を
     </item>
     <item>
       <title>Skills</title>
-      <link>http://localhost:1313/profile/fixed/skills/</link>
+      <link>https://okaponta.github.io/profile/fixed/skills/</link>
       <pubDate>Fri, 24 Sep 2021 19:40:02 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/skills/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/skills/</guid>
       <description>&lt;p&gt;スキル詳細版です。&lt;/p&gt;
 &lt;h2 id=&#34;os&#34;&gt;OS&lt;/h2&gt;
 &lt;ul&gt;
@@ -858,9 +858,9 @@ VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch
     </item>
     <item>
       <title>Profile</title>
-      <link>http://localhost:1313/profile/fixed/profile/</link>
+      <link>https://okaponta.github.io/profile/fixed/profile/</link>
       <pubDate>Fri, 24 Sep 2021 18:20:02 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/profile/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/profile/</guid>
       <description>&lt;p&gt;ご訪問ありがとうございます！😃&lt;br&gt;
 ソフトウェアエンジニアやってる&lt;a href=&#34;https://github.com/okaponta&#34;&gt;@Okaponta&lt;/a&gt;です。&lt;/p&gt;
 &lt;p&gt;職歴、技術セット、大学などは下の方に記載しています。&lt;/p&gt;
@@ -894,7 +894,7 @@ VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;
-&lt;p&gt;スキル概要です。詳細版については&lt;a href=&#34;http://localhost:1313/profile/fixed/skills/&#34;&gt;こちら&lt;/a&gt;をご覧ください。&lt;/p&gt;
+&lt;p&gt;スキル概要です。詳細版については&lt;a href=&#34;https://okaponta.github.io/profile/fixed/skills/&#34;&gt;こちら&lt;/a&gt;をご覧ください。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;OS
 &lt;ul&gt;
@@ -943,9 +943,9 @@ VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch
     </item>
     <item>
       <title>ブログを開設してみた</title>
-      <link>http://localhost:1313/profile/posts/init/</link>
+      <link>https://okaponta.github.io/profile/posts/init/</link>
       <pubDate>Tue, 21 Sep 2021 03:12:32 +0900</pubDate>
-      <guid>http://localhost:1313/profile/posts/init/</guid>
+      <guid>https://okaponta.github.io/profile/posts/init/</guid>
       <description>&lt;h2 id=&#34;動機&#34;&gt;動機&lt;/h2&gt;
 &lt;p&gt;新卒で入社してから、もっぱらサーバー側の開発に携わってきました。
 しかし、エンジニアで生活するにあたって、Webとかフロントとかできないことへのコンプレックスが一定あります😅&lt;/p&gt;

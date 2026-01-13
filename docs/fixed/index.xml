@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Fixeds on Okaponta</title>
-    <link>http://localhost:1313/profile/fixed/</link>
+    <link>https://okaponta.github.io/profile/fixed/</link>
     <description>Recent content in Fixeds on Okaponta</description>
     <image>
       <title>Okaponta</title>
-      <url>http://localhost:1313/profile/profile.jpg</url>
-      <link>http://localhost:1313/profile/profile.jpg</link>
+      <url>https://okaponta.github.io/profile/profile.jpg</url>
+      <link>https://okaponta.github.io/profile/profile.jpg</link>
     </image>
     <generator>Hugo -- 0.147.9</generator>
     <language>en</language>
     <lastBuildDate>Sat, 25 Sep 2021 23:12:10 +0900</lastBuildDate>
-    <atom:link href="http://localhost:1313/profile/fixed/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://okaponta.github.io/profile/fixed/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Works</title>
-      <link>http://localhost:1313/profile/fixed/works/</link>
+      <link>https://okaponta.github.io/profile/fixed/works/</link>
       <pubDate>Sat, 25 Sep 2021 23:12:10 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/works/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/works/</guid>
       <description>&lt;p&gt;To Be Updated&amp;hellip;&lt;/p&gt;
 &lt;h2 id=&#34;qiita&#34;&gt;Qiita&lt;/h2&gt;
 &lt;p&gt;細々アウトプットはQiitaにて行っています。&lt;/p&gt;
@@ -45,9 +45,9 @@
     </item>
     <item>
       <title>Skills</title>
-      <link>http://localhost:1313/profile/fixed/skills/</link>
+      <link>https://okaponta.github.io/profile/fixed/skills/</link>
       <pubDate>Fri, 24 Sep 2021 19:40:02 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/skills/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/skills/</guid>
       <description>&lt;p&gt;スキル詳細版です。&lt;/p&gt;
 &lt;h2 id=&#34;os&#34;&gt;OS&lt;/h2&gt;
 &lt;ul&gt;
@@ -117,9 +117,9 @@ VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch
     </item>
     <item>
       <title>Profile</title>
-      <link>http://localhost:1313/profile/fixed/profile/</link>
+      <link>https://okaponta.github.io/profile/fixed/profile/</link>
       <pubDate>Fri, 24 Sep 2021 18:20:02 +0900</pubDate>
-      <guid>http://localhost:1313/profile/fixed/profile/</guid>
+      <guid>https://okaponta.github.io/profile/fixed/profile/</guid>
       <description>&lt;p&gt;ご訪問ありがとうございます！😃&lt;br&gt;
 ソフトウェアエンジニアやってる&lt;a href=&#34;https://github.com/okaponta&#34;&gt;@Okaponta&lt;/a&gt;です。&lt;/p&gt;
 &lt;p&gt;職歴、技術セット、大学などは下の方に記載しています。&lt;/p&gt;
@@ -153,7 +153,7 @@ VPC, EC2, ECS, S3, RDS, CloudFront, Route53, Lambda, Athena, Kinesis, CloudWatch
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;
-&lt;p&gt;スキル概要です。詳細版については&lt;a href=&#34;http://localhost:1313/profile/fixed/skills/&#34;&gt;こちら&lt;/a&gt;をご覧ください。&lt;/p&gt;
+&lt;p&gt;スキル概要です。詳細版については&lt;a href=&#34;https://okaponta.github.io/profile/fixed/skills/&#34;&gt;こちら&lt;/a&gt;をご覧ください。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;OS
 &lt;ul&gt;

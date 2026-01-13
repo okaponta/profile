@@ -1,3 +1,3 @@
 User-agent: *
-Disallow: /
-Sitemap: http://localhost:1313/profile/sitemap.xml
+Disallow:
+Sitemap: https://okaponta.github.io/profile/sitemap.xml
