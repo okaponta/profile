@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Dairy on Okaponta</title>
-    <link>https://okaponta.github.io/profile/tags/dairy/</link>
+    <link>http://localhost:1313/profile/tags/dairy/</link>
     <description>Recent content in Dairy on Okaponta</description>
     <image>
       <title>Okaponta</title>
-      <url>https://okaponta.github.io/profile/profile.jpg</url>
-      <link>https://okaponta.github.io/profile/profile.jpg</link>
+      <url>http://localhost:1313/profile/profile.jpg</url>
+      <link>http://localhost:1313/profile/profile.jpg</link>
     </image>
     <generator>Hugo -- 0.147.9</generator>
     <language>en</language>
     <lastBuildDate>Tue, 21 Sep 2021 03:12:32 +0900</lastBuildDate>
-    <atom:link href="https://okaponta.github.io/profile/tags/dairy/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/profile/tags/dairy/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ブログを開設してみた</title>
-      <link>https://okaponta.github.io/profile/posts/init/</link>
+      <link>http://localhost:1313/profile/posts/init/</link>
       <pubDate>Tue, 21 Sep 2021 03:12:32 +0900</pubDate>
-      <guid>https://okaponta.github.io/profile/posts/init/</guid>
+      <guid>http://localhost:1313/profile/posts/init/</guid>
       <description>&lt;h2 id=&#34;動機&#34;&gt;動機&lt;/h2&gt;
 &lt;p&gt;新卒で入社してから、もっぱらサーバー側の開発に携わってきました。
 しかし、エンジニアで生活するにあたって、Webとかフロントとかできないことへのコンプレックスが一定あります😅&lt;/p&gt;
